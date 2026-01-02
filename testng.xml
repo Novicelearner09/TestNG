@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Login_Functionality">
+
+  <test thread-count="1" name="Login_functionality_Test_Name">
+  <classes>
+  <class name="TestNGFolder.LoginFunctionality"/>
+  </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="1" name="Profile_functionality_Test_Name">
+  <classes>
+  <class name="TestNGFolder.ProfileTest"/>
+  </classes>
+  </test> <!-- Test -->
+  
+  <!-- Testing Complete Package Commands-->
+  <test name="Testing_Complete_Package">
+  <packages>
+  <package name="TestingPackage"/>
+  </packages>
+  </test>
+  
+  
+</suite> <!-- Suite -->

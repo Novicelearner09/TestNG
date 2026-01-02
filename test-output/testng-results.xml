@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-01T18:38:44 IST" name="Suite" finished-at="2026-01-01T18:38:44 IST" duration-ms="34">
+    <groups>
+    </groups>
+    <test started-at="2026-01-01T18:38:44 IST" name="Test" finished-at="2026-01-01T18:38:44 IST" duration-ms="34">
+      <class name="ExecutionOrder.AnnotationTesting">
+        <test-method is-config="true" signature="beforeClassAnnotationTestingClass()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="beforeClassAnnotationTestingClass" finished-at="2026-01-01T18:38:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassAnnotationTestingClass -->
+        <test-method signature="actualTestOrMethod()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="actualTestOrMethod" finished-at="2026-01-01T18:38:44 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- actualTestOrMethod -->
+        <test-method is-config="true" signature="beforeMethodAnnotation()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="beforeMethodAnnotation" finished-at="2026-01-01T18:38:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodAnnotation -->
+        <test-method is-config="true" signature="afterMethodAnnotation()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="afterMethodAnnotation" finished-at="2026-01-01T18:38:44 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodAnnotation -->
+        <test-method is-config="true" signature="afterClassAnnotation()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="afterClassAnnotation" finished-at="2026-01-01T18:38:44 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClassAnnotation -->
+        <test-method is-config="true" signature="afterTestAnnotation()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="afterTestAnnotation" finished-at="2026-01-01T18:38:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTestAnnotation -->
+        <test-method is-config="true" signature="afterSuiteAnnotation()[pri:0, instance:ExecutionOrder.AnnotationTesting@776aec5c]" started-at="2026-01-01T18:38:44 IST" name="afterSuiteAnnotation" finished-at="2026-01-01T18:38:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuiteAnnotation -->
+      </class> <!-- ExecutionOrder.AnnotationTesting -->
+      <class name="ExecutionOrder.SampleTestngUsage">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:ExecutionOrder.SampleTestngUsage@6c6cb480]" started-at="2026-01-01T18:38:44 IST" name="beforeSuite" finished-at="2026-01-01T18:38:44 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:ExecutionOrder.SampleTestngUsage@6c6cb480]" started-at="2026-01-01T18:38:44 IST" name="beforeTest" finished-at="2026-01-01T18:38:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+      </class> <!-- ExecutionOrder.SampleTestngUsage -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
